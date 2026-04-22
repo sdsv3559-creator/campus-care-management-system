@@ -1,0 +1,31 @@
+# Campus Care Email Configuration
+# Copy this file to .env and update with your actual email settings
+
+# Email Server Configuration
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your-email@gmail.com
+SMTP_PASS=your-app-password
+
+# Email Settings
+FROM_EMAIL=your-email@gmail.com
+APP_NAME=Campus Care
+
+# Optional: Redirect all notifications to a single email for testing
+# NOTIFY_SINGLE_TO=test@example.com
+
+# Optional: Fallback email addresses (comma-separated)
+# NOTIFY_FALLBACK_TO=admin@example.com,backup@example.com
+
+# Test Email Addresses (for testing purposes)
+TEST_EMAIL=test@example.com
+TEST_HOD_EMAIL=hod@example.com
+TEST_ADMIN_EMAIL=admin@example.com
+
+# Database Configuration
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=your-password
+DB_NAME=campus_care
+
+
